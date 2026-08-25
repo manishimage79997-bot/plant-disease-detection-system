@@ -216,3 +216,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dataset
+data/raw/plantvillage/
+
+# Python environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc

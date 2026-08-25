@@ -1,0 +1,26 @@
+PLANT DISEASE CLASSIFICATION RESULTS
+=====================================
+
+Model:
+ResNet-50 with Transfer Learning
+
+Dataset:
+PlantVillage
+
+Number of Classes:
+38
+
+Test Set:
+10,948 images
+
+Performance:
+Test Accuracy   : 96.36%
+Macro Precision : 95.94%
+Macro Recall    : 94.82%
+Macro F1-Score  : 95.26%
+
+Training:
+Epochs          : 3
+
+Saved Model:
+best_resnet50_classification.pth
